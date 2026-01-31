@@ -1,0 +1,25 @@
+.App {
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logout-btn:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.content {
+  flex-grow: 1;
+  margin-left: 240px;
+  padding: 3rem;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: var(--transition);
+}
